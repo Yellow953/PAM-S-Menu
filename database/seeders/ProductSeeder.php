@@ -16,7 +16,7 @@ class ProductSeeder extends Seeder
             [1, 'Mozerella Crepe', '', 1, 4, 'assets/images/mozerella-crepe.jpg'],
             [1, 'Pizza Crepe', '', 1, 8, 'assets/images/pizza-crepe.jpeg'],
             [2, 'Bueno Spread Crepe', '', 1, 6, 'assets/images/bueno-spread-crepe.jpg'],
-            [2, 'Dark Chocolate Crepe', '', 1, 4.5, 'assets/images/no_img_sweet.png'],
+            [2, 'Dark Chocolate Crepe', '', 1, 4.5, 'assets/images/dark-chocolate-crepe.jpeg'],
             [2, 'Fettuccine Nutella White Crepe', '', 1, 5.5, 'assets/images/fettuccine-nutella-white.jpeg'],
             [2, 'Fettuccine White Crepe', '', 1, 5, 'assets/images/no_img_sweet.png'],
             [2, 'Fettuccine White Pistachio Crepe', '', 1, 7, 'uploads/products/Fettuccine-white-pistachio.png'],
@@ -26,18 +26,22 @@ class ProductSeeder extends Seeder
             [2, 'Lotus Crepe', '', 1, 4.5, 'uploads/products/Lottus-crepe.png'],
             [2, 'Pistachio Crepe', '', 1, 6, 'assets/images/pistachio-crepe.jpg'],
             [2, 'White Chocolate Crepe', '', 1, 3.7, 'assets/images/White-chocolate-crepe.jpg'],
-            [2, 'Mana Crepe', '', 1, 6, 'assets/images/no_img_sweet.png'],
+            [2, 'Mana Crepe', '', 1, 6, 'assets/images/mana-crepe.jpeg'],
             [2, 'Sushi Ashta Crepe', '', 1, 6, 'assets/images/sushi-ashta-crepe.jpeg'],
             [2, 'Sushi Brownie Crepe', '', 1, 6, 'assets/images/sushi-brownie-crepe.jpeg'],
             [2, 'Oreo Crepe', '', 1, 6, 'assets/images/oreo-crepe.jpeg'],
+            [2, 'Dr Food Flio Crepe', '', 1, 6.74, 'assets/images/dr-food-flio-crepe.jpeg'],
             [3, 'Kinder Pancake Box', '', 1, 6, 'assets/images/kinder-pancake.jpg'],
             [3, 'Lotus Pancake Box', '', 1, 5, 'assets/images/lotus-pancake.jpeg'],
             [3, 'Nutella Pancake Box', '', 1, 5, 'assets/images/nutella-pancake.jpg'],
             [3, 'Oreo Pancake Box', '', 1, 6, 'assets/images/oreo-pancake.jpeg'],
             [3, 'Pistachio Pancake Box', '', 1, 6, 'assets/images/pistachio-pancake.jpg'],
             [3, 'Waffle Pain', '', 1, 4.5, 'assets/images/waffle-plain.jpg'],
-            [4, 'Ice Cream Cone', '', 1, 2.58, 'assets/images/no_img_sweet.png'],
-            [4, 'Ice Cream Cup', '', 1, 3, 'assets/images/no_img_sweet.png'],
+            [3, 'Mini Pancakes', '', 1, 6.74, 'assets/images/mini-pancakes.jpeg'],
+            [3, 'The Ultimate Mini Pancakes Platter', '', 1, 6.74, 'assets/images/ultimate-mini-pancakes-platter.jpeg'],
+            [3, 'Dr Food Flio Pancakes', '', 1, 6.74, 'assets/images/dr-food-flio-pancakes.jpeg'],
+            [4, 'Ice Cream Cone', '', 1, 2.58, 'assets/images/ice-cream-cone.jpeg'],
+            [4, 'Ice Cream Cup', '', 1, 3, 'assets/images/ice-cream-cup.jpeg'],
             [4, 'Ice Cream 1/2 Kg', '', 1, 6.17, 'assets/images/Ice-cream-0,5kg.jpg'],
             [4, 'Ice Cream 1 KG', '', 1, 12.35, 'assets/images/Ice-cream-1kg.jpg'],
             [7, "Pepsi Can", '', 1, 1, 'assets/images/pepsi-can-330ml.jpg'],
@@ -499,7 +503,7 @@ class ProductSeeder extends Seeder
                 'description' => "",
                 'cost' => 1,
                 'price' => 4,
-                'image' => 'assets/images/no_img_sweet.png',
+                'image' => 'assets/images/juice-bottle.jpeg',
                 'variants' => [
                     [
                         'title' => 'Size',
@@ -517,7 +521,7 @@ class ProductSeeder extends Seeder
                 'description' => "",
                 'cost' => 1,
                 'price' => 4,
-                'image' => 'assets/images/no_img_sweet.png',
+                'image' => 'assets/images/juice-bottle.jpeg',
                 'variants' => [
                     [
                         'title' => 'Size',
@@ -535,7 +539,7 @@ class ProductSeeder extends Seeder
                 'description' => "",
                 'cost' => 1,
                 'price' => 6,
-                'image' => 'assets/images/no_img_sweet.png',
+                'image' => 'assets/images/juice-bottle.jpeg',
                 'variants' => [
                     [
                         'title' => 'Size',
@@ -553,7 +557,7 @@ class ProductSeeder extends Seeder
                 'description' => "",
                 'cost' => 1,
                 'price' => 4,
-                'image' => 'assets/images/no_img_sweet.png',
+                'image' => 'assets/images/juice-bottle.jpeg',
                 'variants' => [
                     [
                         'title' => 'Size',
@@ -571,7 +575,7 @@ class ProductSeeder extends Seeder
                 'description' => "",
                 'cost' => 1,
                 'price' => 5,
-                'image' => 'assets/images/no_img_sweet.png',
+                'image' => 'assets/images/juice-bottle.jpeg',
                 'variants' => [
                     [
                         'title' => 'Size',
@@ -589,7 +593,7 @@ class ProductSeeder extends Seeder
                 'description' => "",
                 'cost' => 1,
                 'price' => 5,
-                'image' => 'assets/images/no_img_sweet.png',
+                'image' => 'assets/images/juice-bottle.jpeg',
                 'variants' => [
                     [
                         'title' => 'Size',
@@ -607,7 +611,7 @@ class ProductSeeder extends Seeder
                 'description' => "",
                 'cost' => 1,
                 'price' => 4.5,
-                'image' => 'assets/images/no_img_sweet.png',
+                'image' => 'assets/images/juice-bottle.jpeg',
                 'variants' => [
                     [
                         'title' => 'Size',
@@ -625,7 +629,7 @@ class ProductSeeder extends Seeder
                 'description' => "",
                 'cost' => 1,
                 'price' => 4,
-                'image' => 'assets/images/no_img_sweet.png',
+                'image' => 'assets/images/juice-bottle.jpeg',
                 'variants' => [
                     [
                         'title' => 'Size',
@@ -643,7 +647,7 @@ class ProductSeeder extends Seeder
                 'description' => "",
                 'cost' => 1,
                 'price' => 6,
-                'image' => 'assets/images/no_img_sweet.png',
+                'image' => 'assets/images/juice-bottle.jpeg',
                 'variants' => [
                     [
                         'title' => 'Size',
@@ -661,7 +665,7 @@ class ProductSeeder extends Seeder
                 'description' => "",
                 'cost' => 1,
                 'price' => 6.5,
-                'image' => 'assets/images/no_img_sweet.png',
+                'image' => 'assets/images/juice-bottle.jpeg',
                 'variants' => [
                     [
                         'title' => 'Size',
@@ -679,7 +683,7 @@ class ProductSeeder extends Seeder
                 'description' => "",
                 'cost' => 1,
                 'price' => 5,
-                'image' => 'assets/images/no_img_sweet.png',
+                'image' => 'assets/images/juice-bottle.jpeg',
                 'variants' => [
                     [
                         'title' => 'Size',
@@ -697,7 +701,7 @@ class ProductSeeder extends Seeder
                 'description' => "",
                 'cost' => 1,
                 'price' => 6,
-                'image' => 'assets/images/no_img_sweet.png',
+                'image' => 'assets/images/juice-bottle.jpeg',
                 'variants' => [
                     [
                         'title' => 'Size',
@@ -715,7 +719,7 @@ class ProductSeeder extends Seeder
                 'description' => "",
                 'cost' => 1,
                 'price' => 6,
-                'image' => 'assets/images/no_img_sweet.png',
+                'image' => 'assets/images/juice-bottle.jpeg',
                 'variants' => [
                     [
                         'title' => 'Size',
@@ -733,7 +737,7 @@ class ProductSeeder extends Seeder
                 'description' => "",
                 'cost' => 1,
                 'price' => 5,
-                'image' => 'assets/images/no_img_sweet.png',
+                'image' => 'assets/images/juice-bottle.jpeg',
                 'variants' => [
                     [
                         'title' => 'Size',
