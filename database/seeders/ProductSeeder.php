@@ -13,24 +13,27 @@ class ProductSeeder extends Seeder
     {
         $products = [
             [1, 'Mixed Cheese & Ham', '', 1, 5.5, 'assets/images/mixed-ham-and-cheese.jpg'],
-            [1, 'Mozerella Crepe', '', 1, 4, 'assets/images/mozerella-crepe.jpg'],
+            [1, 'Mozzarella Crepe', '', 1, 4, 'assets/images/mozerella-crepe.jpg'],
             [1, 'Pizza Crepe', '', 1, 8, 'assets/images/pizza-crepe.jpeg'],
+            [1, 'Turkey and Cheese Crepe', '', 1, 5.5, 'assets/images/turkey-cheese-crepe.jpg'],
+            [1, 'Hot Dog Crepe', '', 1, 6, 'assets/images/hot-dog-crepe.jpg'],
+            [1, 'Pepperoni Mixed Cheese Crepe', '', 1, 6.5, 'assets/images/pepperoni-mixed-cheese-crepe.jpg'],
             [2, 'Bueno Spread Crepe', '', 1, 6, 'assets/images/bueno-spread-crepe.jpg'],
             [2, 'Dark Chocolate Crepe', '', 1, 4.5, 'assets/images/dark-chocolate-crepe.jpeg'],
             [2, 'Fettuccine Nutella White Crepe', '', 1, 5.5, 'assets/images/fettuccine-nutella-white.jpeg'],
-            [2, 'Fettuccine White Crepe', '', 1, 5, 'assets/images/no_img_sweet.png'],
             [2, 'Fettuccine White Pistachio Crepe', '', 1, 7, 'uploads/products/Fettuccine-white-pistachio.png'],
             [2, "Hershey's Crepe", '', 1, 6, 'assets/images/hersheys-crepe.jpg'],
             [2, 'Kinder Crepe', '', 1, 7, 'assets/images/kinder-crepe.jpg'],
             [2, 'Nutella Crepe', '', 1, 5, 'assets/images/nutella-crepe.jpeg'],
             [2, 'Lotus Crepe', '', 1, 4.5, 'uploads/products/Lottus-crepe.png'],
             [2, 'Pistachio Crepe', '', 1, 6, 'assets/images/pistachio-crepe.jpg'],
-            [2, 'White Chocolate Crepe', '', 1, 3.7, 'assets/images/White-chocolate-crepe.jpg'],
+            [2, 'White Chocolate Crepe', '', 1, 5, 'assets/images/White-chocolate-crepe.jpg'],
             [2, 'Mana Crepe', '', 1, 6, 'assets/images/mana-crepe.jpeg'],
-            [2, 'Sushi Ashta Crepe', '', 1, 6, 'assets/images/sushi-ashta-crepe.jpeg'],
+            [2, 'Sushi Ashta Crepe', '', 1, 6.66, 'assets/images/sushi-ashta-crepe.jpeg'],
             [2, 'Sushi Brownie Crepe', '', 1, 6, 'assets/images/sushi-brownie-crepe.jpeg'],
             [2, 'Oreo Crepe', '', 1, 6, 'assets/images/oreo-crepe.jpeg'],
             [2, 'Dr Food Flio Crepe', '', 1, 6.74, 'assets/images/dr-food-flio-crepe.jpeg'],
+            [2, 'Butter and Sugar Crepe', '', 1, 4, 'assets/images/butter-sugar-crepe.jpg'],
             [3, 'Kinder Pancake Box', '', 1, 6, 'assets/images/kinder-pancake.jpg'],
             [3, 'Lotus Pancake Box', '', 1, 5, 'assets/images/lotus-pancake.jpeg'],
             [3, 'Nutella Pancake Box', '', 1, 5, 'assets/images/nutella-pancake.jpg'],
@@ -49,11 +52,7 @@ class ProductSeeder extends Seeder
             [7, "Seven Up", '', 1, 1, 'assets/images/7up-can.jpg'],
             [7, "Seven Diet", '', 1, 1, 'assets/images/7up-diet-can.jpg'],
             [7, "Miranda", '', 1, 1, 'assets/images/mirinda-can-330ml.jpg'],
-            [7, "Almaza Light", '', 1, 1.55, 'assets/images/no_img_sweet.png'],
-            [7, "Almaza Normal", '', 1, 1.55, 'assets/images/no_img_sweet.png'],
-            [7, "Almaza Rose", '', 1, 1.55, 'assets/images/no_img_sweet.png'],
             [7, "Water Small 0.5 L", '', 1, 0.44, 'assets/images/tannourine-0,5l.jpg'],
-            [7, "Water Large 1 L", '', 1, 0.66, 'assets/images/no_img_sweet.png'],
             [9, "Oreo Milkshake", '', 1, 5, 'assets/images/oreo-milkshake.jpeg'],
             [9, "Mango Milkshake", '', 1, 5, 'assets/images/mango-milkshake.jpeg'],
             [9, "Lotus Milkshake", '', 1, 5, 'assets/images/lotus-milkshake.jpeg'],
@@ -299,25 +298,6 @@ class ProductSeeder extends Seeder
                             ['Small', 0],
                             ['Medium', 3],
                             ['Large', 6],
-                        ]
-                    ]
-                ]
-            ],
-            [
-                'category_id' => 5,
-                'name' => "Extra Juice",
-                'description' => "",
-                'cost' => 1,
-                'price' => 3,
-                'image' => 'assets/images/no_img_sweet.png',
-                'variants' => [
-                    [
-                        'title' => 'Size',
-                        'type' => 'single',
-                        'options' => [
-                            ['Small', 0],
-                            ['Medium', 1],
-                            ['Large', 2],
                         ]
                     ]
                 ]
@@ -883,6 +863,42 @@ class ProductSeeder extends Seeder
                         ]
                     ]
                 ]
+            ],
+            [
+                'category_id' => 10,
+                'name' => "Pam's Mix Box",
+                'description' => "",
+                'cost' => 1,
+                'price' => 7,
+                'image' => 'assets/images/pams-mix-box.jpg',
+                'variants' => []
+            ],
+            [
+                'category_id' => 10,
+                'name' => "The Duo Box",
+                'description' => "",
+                'cost' => 1,
+                'price' => 8,
+                'image' => 'assets/images/duo-box.jpg',
+                'variants' => []
+            ],
+            [
+                'category_id' => 10,
+                'name' => "Lotus Cream Cup",
+                'description' => "",
+                'cost' => 1,
+                'price' => 6.5,
+                'image' => 'assets/images/lotus-cream-cup.jpg',
+                'variants' => []
+            ],
+            [
+                'category_id' => 10,
+                'name' => "Crispy Oreo Strawberry Cup",
+                'description' => "",
+                'cost' => 1,
+                'price' => 6.5,
+                'image' => 'assets/images/crispy-oreo-strawberry-cup.jpg',
+                'variants' => []
             ],
         ];
 
